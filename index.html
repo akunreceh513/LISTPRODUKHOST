@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MANZ OFFICIAL - Jual Akun Game Murah</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background-image: url('20260324_164329.JPG');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            min-height: 100vh;
+            color: white;
+            overflow-x: hidden;
+        }
+
+        .overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(0,0,0,0.7), rgba(255,0,150,0.3));
+            z-index: -1;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 20px #ff00ff, 0 0 30px #ff00ff; }
+            to { text-shadow: 0 0 30px #00ffff, 0 0 40px #00ffff; }
+        }
+
+        .logo {
+            font-size: 4rem;
+            font-weight: bold;
+            background: linear-gradient(45deg, #ff00ff, #00ffff, #ffff00);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .tagline {
+            font-size: 1.5rem;
+            opacity: 0.9;
+            margin-bottom: 30px;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+
+        .product-card {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(15px);
+            border-radius: 20px;
+            padding: 30px;
+            text-align: center;
+            border: 2px solid rgba(255,255,255,0.2);
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .product-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent, rgba(255,255,255,0.1), transparent);
+            transform: rotate(45deg);
+            transition: all 0.6s;
+            opacity: 0;
+        }
+
+        .product-card:hover::before {
+            animation: shine 0.6s ease-in-out;
+            opacity: 1;
+        }
+
+        @keyframes shine {
+            0% { transform: translateX(-100%) translateY(-100%) rotate(45deg); }
+            100% { transform: translateX(100%) translateY(100%) rotate(45deg); }
+        }
+
+        .product-card:hover {
+            transform: translateY(-15px) scale(1.05);
+            border-color: #ff00ff;
+            box-shadow: 0 25px 50px rgba(255,0,255,0.4);
+        }
+
+        .product-icon {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .jb-icon { color: #ffd700; }
+        .ff-icon { color: #ff4444; }
+        .ml-icon { color: #8b1a8b; }
+
+        .product-title {
+            font-size: 2rem;
+            margin-bottom: 15px;
+            background: linear-gradient(45deg, #fff, #ff00ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .price {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #00ff88;
+            text-shadow: 0 0 20px #00ff88;
+            margin-bottom: 20px;
+        }
+
+        .order-btn {
+            display: inline-block;
+            background: linear-gradient(45deg, #ff00ff, #00ffff);
+            color: white;
+            padding: 15px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(255,0,255,0.4);
+            border: none;
+        }
+
+        .order-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 15px 40px rgba(0,255,255,0.6);
+            background: linear-gradient(45deg, #00ffff, #ff00ff);
+        }
+
+        .footer {
+            text-align: center;
+            padding: 40px 0;
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 40px;
+            right: 40px;
+            background: linear-gradient(45deg, #25D366, #128C7E);
+            color: white;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 20px rgba(0,0,0,0.3);
+            z-index: 1000;
+            animation: bounce 2s infinite;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-10px); }
+            60% { transform: translateY(-5px); }
+        }
+
+        @media (max-width: 768px) {
+            .logo { font-size: 2.5rem; }
+            .products-grid { grid-template-columns: 1fr; }
+            .product-card { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="overlay"></div>
+    
+    <div class="container">
+        <header class="header">
+            <h1 class="logo">MANZ OFFICIAL</h1>
+            <p class="tagline">Akun Game Premium Harga Terjangkau 🔥</p>
+        </header>
+
+        <div class="products-grid">
+            <div class="product-card">
+                <span class="product-icon jb-icon">👑</span>
+                <h2 class="product-title">LOGO JB</h2>
+                <div class="price">Rp 5.000</div>
+                <a href="https://t.me/manzoffcl" class="order-btn" target="_blank">ORDER SEKARANG</a>
+            </div>
+
+            <div class="product-card">
+                <span class="product-icon ff-icon">🔥</span>
+                <h2 class="product-title">AKUN FREE FIRE</h2>
+                <div class="price">Rp 50.000 - 100.000</div>
+                <a href="https://t.me/manzoffcl" class="order-btn" target="_blank">ORDER SEKARANG</a>
+            </div>
+
+            <div class="product-card">
+                <span class="product-icon ml-icon">⚔️</span>
+                <h2 class="product-title">AKUN MOBILE LEGENDS</h2>
+                <div class="price">Rp 50.000 - 100.000</div>
+                <a href="https://t.me/manzoffcl" class="order-btn" target="_blank">ORDER SEKARANG</a>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>📲 Order via Telegram: <strong>t.me/manzoffcl</strong></p>
+            <p>🚀 Fast Response - Garansi Uang Kembali</p>
+        </div>
+    </div>
+
+    <a href="https://t.me/manzoffcl" class="whatsapp-float" target="_blank" title="Order via Telegram">
+        💬
+    </a>
+
+</body>
+</html>
